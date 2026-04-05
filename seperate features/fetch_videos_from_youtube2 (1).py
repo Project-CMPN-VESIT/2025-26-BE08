@@ -12,7 +12,7 @@ Original file is located at
 from googleapiclient.discovery import build
 import pandas as pd
 
-API_KEY = "AIzaSyCT8klxRZL5tYzdfWkKKGioeL8hHgCBaVw"
+API_KEY = ""
 
 youtube = build(
     "youtube",
