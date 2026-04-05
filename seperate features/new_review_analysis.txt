@@ -1,0 +1,98 @@
+======================================================================
+          PRODUCT REVIEW ANALYSIS REPORT
+======================================================================
+
+
+📋 SECTION 1: COMBINED SUMMARY
+--------------------------------------------------
+ The Galaxy S24 has a 1080p resolution, Gorilla Glass Victus 2 protection, and 120Hz refresh rate . It has a 50 megapixel main cam, a 10 megapixel 3 time zoom, and a 12 megapixel ultra wide cam . Google's new search AI will scan over your entire screen and then if you circle anything on that screen, whatever's inside the circle will get searched on Google . You can now add weather effects like rain and snow to your image depending on the real time weather .  AMOLED 2X remains industry leading in color, contrast and viewing angles . At 50,000 Rs, it is a solid D. D. at 45,000 or under, it becomes very hard to ignore .
+
+
+📊 SECTION 2: ASPECT-BASED SENTIMENT ANALYSIS
+--------------------------------------------------
+
+🔹 Display         → ⚖️  Neutral (52.6%)
+   Breakdown → ✅  46.1%  ❌   1.3%  ⚖️   52.6%  (total: 76 sentences)
+   └─ "The display on the S24 is great with just one disappointment but first the positive"
+   └─ "2 inches however thanks to having even thinner and still some medical bezels going around the display the dimensions are"
+
+🔹 Performance     → ✅ Positive (52.0%)
+   Breakdown → ✅  52.0%  ❌   8.0%  ⚖️   40.0%  (total: 100 sentences)
+   └─ "Colors are also really fantastic and help bring your content to life and then of course on top of that you get that 1-12"
+   └─ "Anyway the underscreen ultrasonic fingerprint sensor remains to be the best fingerprint sensor on any phone it is super "
+
+🔹 Battery         → ✅ Positive (44.8%)
+   Breakdown → ✅  44.8%  ❌  15.5%  ⚖️   39.7%  (total: 58 sentences)
+   └─ "Colors are also really fantastic and help bring your content to life and then of course on top of that you get that 1-12"
+   └─ "For example on the S23 this bright red screen would have applied a red tinge to the whole image including the sky where "
+
+🔹 Camera          → ✅ Positive (48.1%)
+   Breakdown → ✅  48.1%  ❌   3.9%  ⚖️   48.1%  (total: 154 sentences)
+   └─ "This video is going to be covering everything you need to know"
+   └─ "By the way I am currently working on my S24 versus iPhone 15 comparison video so be sure to subscribe to not miss out on"
+
+🔹 Design/Build    → ⚖️  Neutral (47.3%)
+   Breakdown → ✅  43.9%  ❌   8.8%  ⚖️   47.3%  (total: 148 sentences)
+   └─ "Now there's a lot to like about this phone but there are also some things that I don't like and that I think you should "
+   └─ "This video is going to be covering everything you need to know"
+
+🔹 Software        → ✅ Positive (48.5%)
+   Breakdown → ✅  48.5%  ❌   7.5%  ⚖️   44.0%  (total: 134 sentences)
+   └─ "The S24 is noticeably more comfortable to hold and use and this is thanks to the fact that the S24 now features a flat f"
+   └─ "The display on the S24 is great with just one disappointment but first the positive"
+
+🔹 Price/Value     → ✅ Positive (52.6%)
+   Breakdown → ✅  52.6%  ❌  21.1%  ⚖️   26.3%  (total: 19 sentences)
+   └─ "For example you get circle to search which lets you circle and look up any object on screen whether it be a plant in a p"
+   └─ "It's pretty expensive you'll have to buy a new one whereas on the S25 view sorry S24 S25 is coming later on the S24 you "
+
+🔹 Audio           → ⚖️  Neutral (55.0%)
+   Breakdown → ✅  45.0%  ❌   0.0%  ⚖️   55.0%  (total: 20 sentences)
+   └─ "AI is also integrated in the voice recorder app where you can not only transcribe your recording but it can also identif"
+   └─ "While at this stage it is not fully clear what exactly that means what this sounds to me like is a monthly subscription "
+
+
+🆚 SECTION 3: COMPARISON ACROSS ALL REVIEWS
+--------------------------------------------------
+
+[01] 00001 - Galaxy S24： A Critical Review (3 Weeks Later)
+      Tone    : ✅ Positive (96.9% confidence)
+      Summary :  The S24 is noticeably more comfortable to hold and use than last year's S23 . The OLED display is also much brighter going all the way up to 2600 nits . The underscreen ultrasonic fingerprint sensor remains to be the best fingerprint sensor on any phone .  Some of the biggest features of the S24 are actually AI based . For example you get circle t...
+
+[02] 00002 - iPhone 16 vs Galaxy S24 Full Comparison - Which Compact F
+      Tone    : ✅ Positive (62.3% confidence)
+      Summary :  The iPhone 16 vs Samsung Galaxy S24 Battle is the L-classico of compact flagships . Both these phones have a glass sandwich design where you get glass on the front and the back and a metal frame as well . Both phones have very tough glass for example on the iPhone you get ceramic shield whereas on the S24 you get carming a glass too .  The iPhone ...
+
+[03] 00003 - Samsung Galaxy S24 review
+      Tone    : ✅ Positive (78.3% confidence)
+      Summary :  The Galaxy S24 brings the high-end flagship grade features you expect, within a small and pocketable form factor . Compared to the more expensive S24 Plus, the vanilla model doesn't bring quite as many upgrades, but you do get some refinements . At 6.2 inches, the S24 has a 1080p resolution, Gorilla Glass Victus 2 protection, and 120Hz refresh rat...
+
+[04] 00004 - Samsung Galaxy S24 Review!
+      Tone    : ✅ Positive (87.9% confidence)
+      Summary :  This is the main Android that I've carried with me for quite a few months now . This is backed by SnapDragon's latest, so it absolutely flies through anything you throw at it . Even in the summer heat on the go, wirelessly charging in the car, I haven't had any instances of this overheating either . The fingerprint sensor on the front is super fas...
+
+[05] 00005 - Samsung Galaxy S24 ｜ S24 + Tips Tricks & Hidden Features!
+      Tone    : ✅ Positive (97.9% confidence)
+      Summary :  The S24 really surprised me with all its new features, so let me show you the coolest tips and tricks . I call this drag to share, and what's so cool about this as well is it also works in the Samsung Internet app . If you go into a gallery and select a few different images, you'll notice all the images stack, and now you can just go open any othe...
+
+[06] 00006 - Samsung Galaxy S24 Series (India Units) with Exynos 2400
+      Tone    : ✅ Positive (86.4% confidence)
+      Summary :  The Galaxy S24 might be the more important device because generally in India case in India we are not getting flagship Android smartphones that are on the compact size. And this is a reality with this one the S24 is fairly compact. I like the size of this one though it's a very very compact one as you can see easily puts in your hand. This also is...
+
+[07] 00007 - Samsung Galaxy S24⧸Ultra Impressions： More Than Meets The
+      Tone    : ✅ Positive (91.8% confidence)
+      Summary :  The Galaxy S24, S24 Plus and S24 Ultra are the latest phones from Samsung . They look very similar to the S23 lineup, especially design wise, but it's when you get under the hood that it gets way more interesting .  The new S24 Ultra is completely 100% flat from corner to corner . There's less bezels all the way around in the screen goes to the ve...
+
+[08] 00008 - Galaxy S24 Series： Design Film ｜ Samsung
+      Tone    : ⚖️ Neutral (48.8% confidence)
+      Summary : I used to let jump Open your eyes and tear blind, says singer . The new star's form is here . I used to love to jump, but now I love to live in the shadows .
+
+[09] 00009 - Samsung Galaxy S24 (Snapdragon) Review： After Biggest Pri
+      Tone    : ⚖️ Neutral (52.5% confidence)
+      Summary :  Flipkart is selling the Samson Galaxy S24 for 50,000 rupees in its Republic Day sale . The S24 launched with the Exynos 2400 last year in India and launched in September for 75,000 . In this sale, the S24 is being offered for even less than that if you play your cards right . In the hand, it feels dense, reassuring and unmistakably premium .  The ...
+
+[10] 00010 - Samsung Galaxy S24 Review - The PERFECT Small Phone？
+      Tone    : ✅ Positive (96.1% confidence)
+      Summary :  The Galaxy S24 is Samsung's smallest of its latest flagships, and maybe the best phone for anyone that's looking for a great device on an ergonomic package . The rounded curves feel better in your hand than this new flat approach to the aluminum rails, adds a touch of minimalism that doesn't feel sharp at all .  At 6.2 inches the diagonal, this dy...
+
+======================================================================

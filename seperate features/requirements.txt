@@ -1,0 +1,67 @@
+# # YouTube Multi-Video Analysis System - Requirements
+# # Python 3.8+ required
+
+# # Video/Audio Processing
+# yt-dlp>=2023.10.13
+# openai-whisper>=20231117
+# ffmpeg-python>=0.2.0
+
+# # Deep Learning & Transformers
+# torch>=2.0.0
+# transformers>=4.30.0
+
+# # NLP & Text Analysis
+# textblob>=0.17.1
+# vaderSentiment>=3.3.2
+# nltk>=3.8.1
+
+# # Machine Learning
+# scikit-learn>=1.3.0
+# numpy>=1.24.0
+# pandas>=2.0.0
+
+# # Visualization
+# matplotlib>=3.7.0
+# seaborn>=0.12.0
+# plotly>=5.14.0
+# wordcloud>=1.9.0
+# kaleido>=0.2.1
+
+# # Utilities
+# pytube>=15.0.0
+# python-dotenv>=1.0.0
+
+
+# YouTube Multi-Video Analysis System - Requirements
+# Python 3.8+ required
+
+# Video/Audio Processing
+yt-dlp>=2023.10.13
+openai-whisper>=20231117
+ffmpeg-python>=0.2.0
+
+# Deep Learning & Transformers
+torch>=2.0.0
+transformers>=4.30.0
+
+# NLP & Text Analysis
+textblob>=0.17.1
+vaderSentiment>=3.3.2
+nltk>=3.8.1
+spacy>=3.5.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+wordcloud>=1.9.0
+kaleido>=0.2.1
+
+# Utilities
+pytube>=15.0.0
+python-dotenv>=1.0.0
