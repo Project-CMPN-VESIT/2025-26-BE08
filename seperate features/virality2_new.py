@@ -37,16 +37,16 @@ emotion_pipeline = pipeline(
 # -----------------------------
 models = {
     "wav2vec2": "facebook/wav2vec2-base-960h",
-    "wavlm": "microsoft/wavlm-base",
-    "hubert": "facebook/hubert-base-ls960",
-    "data2vec": "facebook/data2vec-audio-base-960h"
+    # "wavlm": "microsoft/wavlm-base",
+    # "hubert": "facebook/hubert-base-ls960",
+    # "data2vec": "facebook/data2vec-audio-base-960h"
 }
 
 # -----------------------------
 # Load model (ONE at a time)
 # -----------------------------
 def load_model(model_name):
-    print(f"\nLoading {model_name}...\n")
+    print(f"/nLoading {model_name}.../n")
 
     processor = AutoFeatureExtractor.from_pretrained(model_name)
     model = AutoModel.from_pretrained(model_name).to(device)
@@ -183,7 +183,7 @@ def save_clips(audio, sr, video_path, segments, base_dir):
 # Main per model
 # -----------------------------
 def process_model(video_path, model_type):
-    print(f"\nProcessing with {model_type}...\n")
+    print(f"/nProcessing with {model_type}.../n")
 
     base_dir = f"outputs/{model_type}"
 
@@ -231,14 +231,14 @@ def process_model(video_path, model_type):
     del model
     torch.cuda.empty_cache()
 
-    print(f"{model_type} DONE.\n")
+    print(f"{model_type} DONE./n")
 
 
 # -----------------------------
 # MAIN
 # -----------------------------
 def main():
-    video_path = "C:/Users/Ayush/Desktop/apps/inspix/textbased/videos/142536.mp4"
+    video_path = "C:/Users/Ayush/Downloads/groupdance_D17720.mp4"
 
     for model_type in models.keys():
         process_model(video_path, model_type)
